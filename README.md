@@ -41,7 +41,27 @@ The dashboard transforms customer and transaction data into meaningful business 
 
 ## Dashboard Preview
 
-Dashboard screenshots are available in the `outputs/` folder.
+### Interactive Customer Intelligence Dashboard
+
+![Customer Intelligence Dashboard](Outputs/Dashboard.png)
+
+### Customer Analytics Visualizations
+
+**Customer Segmentation**
+
+![Customer Segmentation](Outputs/Customer%20Segmentation.png)
+
+**Sales by Customer Segment**
+
+![Sales by Customer Segment](Outputs/Sales%20by%20Customer%20Segment.png)
+
+**Monthly Sales Trend**
+
+![Monthly Sales Trend](Outputs/Total%20Orders-Monthly%20Sales%20Trend.png)
+
+**Purchase Frequency**
+
+![Purchase Frequency](Outputs/Purchase%20Frequency.png)
 
 ## Project Status
 
